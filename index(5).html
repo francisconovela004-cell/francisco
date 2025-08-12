@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Clínica Vida Saúde</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap">
+</head>
+<style>
+header {
+    color: #fff;
+    padding: 40px 20px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+section {
+        padding: 40px 20px;
+        max-width: 800px;
+        margin: auto;
+    }
+</style>
+<header>
+    <h1>Clínica Vida Saúde</h1>
+    <p><big>Seu bem-estar em primeiro lugar</big></p>
+</header>
+
+<nav>
+    <a href="index(2).html">Sobre</a>
+    <a href="index(3).html">Serviços</a>
+    <a href="index(4).html">Preços</a>
+    <a href="#agendamento">Agendar</a>
+    <a href="index(6).html">Contacto</a>
+</nav>
+
+<section id="agendamento">
+    <h2>Agende sua Consulta</h2>
+    <form action="https://formspree.io/f/xvgqlqkw" method="POST" class="form-group" id="formAgendamento">
+        <input type="text" name="nome" placeholder="Seu Nome" required>
+        <input type="email" name="email" placeholder="Seu Email" required>
+        <input type="tel" name="telefone" placeholder="Seu Telefone" required>
+        <select name="especialidade" required>
+            <option value="">Escolha a Especialidade</option>
+            <option value="Clínico Geral">Clínico Geral</option>
+            <option value="Pediatria">Pediatria</option>
+            <option value="Ginecologia">Ginecologia</option>
+            <option value="Cardiologia">Cardiologia</option>
+            <option value="Dermatologia">Dermatologia</option>
+            <option value="Ortopedia">Ortopedia</option>
+            <option value="Odontologia">Odontologia</option>
+            <option value="Exames">Exames Laboratoriais</option>
+        </select>
+        <input type="date" name="data" required>
+        <input type="time" name="hora" required>
+        <textarea name="mensagem" rows="4" placeholder="Mensagem adicional (opcional)"></textarea>
+
+        <button type="submit" class="btn-email">Agendar por E-mail</button>
+        <button type="button" onclick="enviarWhatsApp()" class="btn-whatsapp">Agendar pelo WhatsApp</button>
+    </form>
+</section>
+<footer>
+    <p>&copy; Eng.Novela 2025 </p>
+  </footer>
+
+  <script>
+  // Alerta simples após envio por e-mail (não é obrigatório)
+document.getElementById('formAgendamento').addEventListener('submit', function() {
+    setTimeout(function() {
+        alert('Sua consulta foi agendada! Entraremos em contato.');
+    }, 100);
+});
+</script>
+<a class="whatsapp-button" href="https://wa.me/841670103" target="_blank" title="Fale conosco no WhatsApp">
+    📞
+  </a>

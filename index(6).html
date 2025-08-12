@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Clínica Vida Saúde</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap">
+</head>
+<style>header {
+    background-image: url(IMG-20231024-WA0028.jpg);
+    color: #fff;
+    padding: 40px 20px;
+    text-align: left;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+</style>
+<header>
+    <h1>Clínica Vida Saúde</h1>
+    <p><big>Seu bem-estar em primeiro lugar</big></p>
+</header>
+
+<nav>
+    <a href="index(2).html">Sobre</a>
+    <a href="index(3).html">Serviços</a>
+    <a href="index(4).html">Preços</a>
+    <a href="index(5).html">Agendar</a>
+    <a href="#contato">Contacto</a>
+</nav>
+<section id="contato">
+    <h2>Fale Conosco</h2>
+    <p>Endereço: Maputo, Matola </p>
+    <p>Telefone: (258) 869253108</p>
+    <p>Email: francisconovela004@gmail.com</p>
+    <p>Localização</p>
+    <iframe src="https://www.google.com/maps/search/google+maps+api/@-25.8424365,32.573092,13z?entry=ttu&g_ep=EgoyMDI1MDgwNi4wIKXMDSoASAFQAw%3D%3D" allowfullscreen></iframe>
+</section>
+
+<a class="whatsapp-fixed" href="https://wa.me/841670103" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" alt="WhatsApp">
+</a>
+<footer>
+    <p>&copy; Eng.Novela 2025 </p>
+  </footer>
+<script>
+function enviarWhatsApp() {
+    var nome = document.querySelector('input[name="nome"]').value;
+    var especialidade = document.querySelector('select[name="especialidade"]').value;
+    var data = document.querySelector('input[name="data"]').value;
+    var hora = document.querySelector('input[name="hora"]').value;
+
+    var mensagem = `Olá, meu nome é ${nome}. Gostaria de agendar uma consulta de ${especialidade} para o dia ${data} às ${hora}.`;
+
+    var telefoneClinica = '+258 849673464'; // Substituir com o número da clínica
+    var url = `https://wa.me/${telefoneClinica}?text=${encodeURIComponent(mensagem)}`;
+    window.open(url, '_blank');
+}
+
+// Alerta simples após envio por e-mail (não é obrigatório)
+document.getElementById('formAgendamento').addEventListener('submit', function() {
+    setTimeout(function() {
+        alert('Sua consulta foi agendada! Entraremos em contato.');
+    }, 100);
+});
+</script>
+</body>
+</html>
